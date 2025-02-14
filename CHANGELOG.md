@@ -8,3 +8,6 @@
 
 ## 0.3.1 - 2024-10-22
 - Batch processing mode
+
+## 0.3.2 - 2025-02-14
+- Improve metadata parsing for encrypted PDFs
