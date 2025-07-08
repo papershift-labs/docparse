@@ -11,3 +11,6 @@
 
 ## 0.3.2 - 2025-02-14
 - Improve metadata parsing for encrypted PDFs
+
+## 0.3.3 - 2025-07-08
+- Fix UTF-8 encoding in CJK documents
