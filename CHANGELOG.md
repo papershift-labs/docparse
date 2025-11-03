@@ -14,3 +14,6 @@
 
 ## 0.3.3 - 2025-07-08
 - Fix UTF-8 encoding in CJK documents
+
+## 0.3.4 - 2025-11-03
+- Update pdfplumber to 0.11.x
