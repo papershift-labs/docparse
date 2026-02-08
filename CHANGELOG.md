@@ -17,3 +17,6 @@
 
 ## 0.3.4 - 2025-11-03
 - Update pdfplumber to 0.11.x
+
+## 0.3.5 - 2026-02-08
+- Fix edge case in table boundary detection
